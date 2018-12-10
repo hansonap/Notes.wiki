@@ -1,4 +1,4 @@
-1. connect esp32
+1. connect esp32 via USB
 1. make sure no other interfaces to esp32 are open (MobaXterm, etc).
 1. open Anaconda prompt
 1. cd to Dropbox/iot/tools
