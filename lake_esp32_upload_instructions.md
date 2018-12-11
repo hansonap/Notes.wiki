@@ -1,5 +1,5 @@
 1. connect esp32 to computer with USB cable
-   ![Anaconda Prompt](https://github.com/hansonap/Notes/blob/master/docs/anaconda_prompt.png?raw=true)
+   - ![Anaconda Prompt](https://github.com/hansonap/Notes/blob/master/docs/anaconda_prompt.png?raw=true)
 1. make sure no other interfaces to esp32 are open (MobaXterm, putty, etc).
 1. open Anaconda prompt
 1. cd to Dropbox/iot/tools
