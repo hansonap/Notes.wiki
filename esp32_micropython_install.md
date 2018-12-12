@@ -6,4 +6,12 @@ These instructions apply to Windows
    - should be "esp32_py36"
 1. Swap to env using "activate esp32_py36"
 1. If necessary, install esptool via `pip install esptool`
-1. Flash ESP
+
+# Erase flash / write flash #
+1. `esptool --port COM<X> erase_flash`
+   - COM7 or COM11 for DAH
+   - Board must be unpluged from breadboard and other capacitance causing sources OR hold `BTN 0` at start. If you fail to do this you may see `"failed to create process." eror, be certain "esptool" Not "esptool.py" `
+
+cd \
+cd Users\DAH\Downloads\Alex_Lake_SZT_Project
+esptool --chip esp32 --port COM7 write_flash -z 0x1000 esp32-20180511-v1.9.4.bin
