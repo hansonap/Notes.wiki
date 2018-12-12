@@ -13,7 +13,7 @@ These instructions apply to Windows
    - COM7 or COM11 for DAH
    - Board must be unpluged from breadboard and other capacitance causing sources OR hold `BTN 0` at start. If you fail to do this you may see  error.
      - Which error :question:
-
-cd \
-cd Users\DAH\Downloads\Alex_Lake_SZT_Project
-esptool --chip esp32 --port COM7 write_flash -z 0x1000 esp32-20180511-v1.9.4.bin
+   - Doesn't matter which directory your at (yet).
+1. [Download](http://micropython.org/download#esp32) micropython esp32 firmware
+1. Change directory to location of esp firmware, example: cd \Users\DAH\Downloads\Alex_Lake_SZT_Project
+1. `esptool --chip esp32 --port COM7 write_flash -z 0x1000 esp32-20180511-v1.9.4.bin`
