@@ -8,3 +8,7 @@
 1. cd to Dropbox/iot/tools
 1. use `ampy --port COM11 put main.py` as needed
 1. use `ampy --port COM11 put sensors.py` as needed
+1. open MobaXterm
+1. Connect using COM<X>
+   - >DAH: double click *COM7 (USB Serial Port (COM7))*
+1. press "Ctrl+D" to soft reset, putting new code into effect.
