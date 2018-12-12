@@ -8,9 +8,11 @@ These instructions apply to Windows
 1. If necessary, install esptool via `pip install esptool`
 
 # Erase flash / write flash #
+> On Windows, do not run `esptool.py` but `esptool` otherwise you may get the error "failed to create process."
 1. `esptool --port COM<X> erase_flash`
    - COM7 or COM11 for DAH
-   - Board must be unpluged from breadboard and other capacitance causing sources OR hold `BTN 0` at start. If you fail to do this you may see `"failed to create process." eror, be certain "esptool" Not "esptool.py" `
+   - Board must be unpluged from breadboard and other capacitance causing sources OR hold `BTN 0` at start. If you fail to do this you may see  error.
+     - Which error :question:
 
 cd \
 cd Users\DAH\Downloads\Alex_Lake_SZT_Project
