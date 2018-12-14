@@ -12,4 +12,4 @@ Sometimes the `umqtt.simple` module is empty! To fix this, download it and copy 
 1. Copy file to lib/umqtt/simple.py. See [lake_esp32_upload_instructions](https://github.com/hansonap/Notes/wiki/lake_esp32_upload_instructions) for general instructions.
 1. Reboot and verify with `from umqtt.simple import MQTTClient`
 
-[1](https://github.com/micropython/micropython-lib/issues/250)
+[[1]](https://github.com/micropython/micropython-lib/issues/250)
