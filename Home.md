@@ -1,4 +1,4 @@
-Welcome to the Notes wiki! Content will be structured into one of the below spaces
+Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/).
 
 # Micropython #
 1. [Documentation notes](https://github.com/hansonap/Notes/wiki/micropython) - APH / micropython collaboration notes.
