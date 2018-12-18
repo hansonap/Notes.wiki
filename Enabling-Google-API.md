@@ -3,7 +3,7 @@
 sudo apt-get update
 sudo apt-get upgrade
 pip install --upgrade google-api-python-client
-pip3 install --upgrade oauth2client
+pip install --upgrade oauth2client
 ```
 
 # Create directory on server to store API related items #
