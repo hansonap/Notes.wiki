@@ -31,6 +31,6 @@ cd gmail_endpoint
 python credentials.py --noauth_local_webserver
 ```
 1. Copy link outputted from putty into chrome.
-1. Sign in.
+1. Sign in with hanson.iot account.
 1. Copy key from chrome and paste into putty
 1. Hit enter.
