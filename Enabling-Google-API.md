@@ -10,7 +10,7 @@
 >>>mkdir google_api
 ```
 
-# Transfer client secret #
+# Transfer client secret and script to receive oauth token#
 > Write up on:
 * how to generate client secret
 * what is a client secret
@@ -21,6 +21,7 @@ From MobaXTerm or cmd prompt:
 ```
 >>>cd <Dropbox sub folder>\iot\tools
 >>>scp client_secret.json pi@pwt.skyhawk.ninja:google_api
+>>>scp client_secret.json pi@pwt.skyhawk.ninja:gmail_endpoint
 ```
 
 # Log server into Google #
