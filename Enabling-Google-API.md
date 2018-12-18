@@ -12,6 +12,7 @@ mkdir google_api
 
 # Transfer client secret #
 > Write up on how to generate client secret, and what it is
+
 From MobaXTerm or cmd prompt:
 ```
 cd <Dropbox sub folder>\iot\tools
