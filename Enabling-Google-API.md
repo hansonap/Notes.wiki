@@ -7,7 +7,7 @@
 
 # Create directory on server to store API related items #
 ```
->>>mkdir google_api
+>>>mkdir gmail_endpoint
 ```
 
 # Transfer client secret and script to receive oauth token#
