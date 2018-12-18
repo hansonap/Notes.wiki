@@ -20,13 +20,14 @@
 From MobaXTerm or cmd prompt:
 ```
 >>>cd <Dropbox sub folder>\iot\tools
->>>scp client_secret.json pi@pwt.skyhawk.ninja:google_api
+>>>scp client_secret.json pi@pwt.skyhawk.ninja:gmail_endpoint
 >>>scp client_secret.json pi@pwt.skyhawk.ninja:gmail_endpoint
 ```
 
 # Log server into Google #
 ```
->>>python lib/credentials.py --noauth_local_webserver
+cd gmail_endpoint
+>>>python credentials.py --noauth_local_webserver
 ```
 1. Copy link outputted from putty into chrome.
 1. Sign in.
