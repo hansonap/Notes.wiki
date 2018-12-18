@@ -1,20 +1,33 @@
 # Install google api on server (Raspberry pi) #
 ```
-sudo apt-get update
-sudo apt-get upgrade
-pip install --upgrade google-api-python-client
+>>>sudo apt-get update
+>>>sudo apt-get upgrade
+>>>pip install --upgrade google-api-python-client
 ```
 
 # Create directory on server to store API related items #
 ```
-mkdir google_api
+>>>mkdir google_api
 ```
 
 # Transfer client secret #
-> Write up on how to generate client secret, and what it is
+> Write up on:
+* how to generate client secret
+* what is a client secret
+* how to create a project (on google API website)
+* how to activate APIs, gmail, etc.
 
 From MobaXTerm or cmd prompt:
 ```
-cd <Dropbox sub folder>\iot\tools
-scp client_secret.json pi@pwt.skyhawk.ninja:google_api
+>>>cd <Dropbox sub folder>\iot\tools
+>>>scp client_secret.json pi@pwt.skyhawk.ninja:google_api
 ```
+
+# Log server into Google #
+```
+>>>python lib/credentials.py --noauth_local_webserver
+```
+1. Copy link outputted from putty into chrome.
+1. Sign in.
+1. Copy key from chrome and paste into putty
+1. Hit enter.
