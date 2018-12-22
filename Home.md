@@ -32,3 +32,13 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [Sled](https://nickferry.com/2015/07/table-saw-cross-cut-miter-sled-in-one-ep58/)
 - [cross cut sled 1](https://nickferry.com/product/table-saw-cross-cut-miter-sled/)
 - [cross cut sled 2](https://www.youtube.com/watch?v=ZtwK9X8o1Gw&list=WL&index=5)
+
+# flying resources #
+- [raw weather station data](https://mesowest.utah.edu/cgi-bin/droman/mesomap.cgi?state=WA&rawsflag=3)
+
+# Server notes #
+- [QOwnNotes](https://www.qownnotes.org/)
+  - [On GitHub](https://github.com/QtWorks/QOwnNotes)
+
+# Honeymoon notes #
+- https://www.luxuryadventures.co.nz/packages/package-85.html?utm_source=facebook&utm_medium=cpc&utm_campaign=Audience+-+Honeymoons&utm_content=Single+Image+-+Adventurers+Honeymoon+-+V2
