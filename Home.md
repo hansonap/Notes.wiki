@@ -41,4 +41,4 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
   - [On GitHub](https://github.com/QtWorks/QOwnNotes)
 
 # Honeymoon notes #
-- https://www.luxuryadventures.co.nz/packages/package-85.html?utm_source=facebook&utm_medium=cpc&utm_campaign=Audience+-+Honeymoons&utm_content=Single+Image+-+Adventurers+Honeymoon+-+V2
+- [Adventurers New Zealand honeymoon](https://www.luxuryadventures.co.nz/packages/package-85.html?utm_source=facebook&utm_medium=cpc&utm_campaign=Audience+-+Honeymoons&utm_content=Single+Image+-+Adventurers+Honeymoon+-+V2)
