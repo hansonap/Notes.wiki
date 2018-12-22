@@ -52,3 +52,6 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 
 # Instant pot recipes #
 - https://www.huffpost.com/entry/best-instant-pot-recipes_n_5a5e6d79e4b096ecfca85dcf
+
+# Python notes #
+- [Virtual environment notes](https://docs.python-guide.org/dev/virtualenvs/)
