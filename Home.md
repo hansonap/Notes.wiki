@@ -57,3 +57,4 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [Virtual environment notes](https://docs.python-guide.org/dev/virtualenvs/)
 - [Algorithms](https://github.com/TheAlgorithms/Python)
 - [Structuring of projects](https://docs.python-guide.org/writing/structure/)
+  - [another resource](https://github.com/pypa/sampleproject)
