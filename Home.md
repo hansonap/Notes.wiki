@@ -55,3 +55,4 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 
 # Python notes #
 - [Virtual environment notes](https://docs.python-guide.org/dev/virtualenvs/)
+- [Algorithms](https://github.com/TheAlgorithms/Python)
