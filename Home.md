@@ -24,3 +24,11 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - https://fsastore.com/Travel-Essentials-C276.aspx
 - Use Promo Code: COVERED - first order
 - https://fsastore.com/Quell-Wearable-Pain-Relief-Bundle--P25674.aspx
+
+# Linux notes #
+- [File system Hierarchy](http://www.aboutlinux.info/2007/03/what-does-etc-stands-for-in-linuxunix.html)
+
+# Table saw notes #
+- [Sled](https://nickferry.com/2015/07/table-saw-cross-cut-miter-sled-in-one-ep58/)
+- [cross cut sled 1](https://nickferry.com/product/table-saw-cross-cut-miter-sled/)
+- [cross cut sled 2](https://www.youtube.com/watch?v=ZtwK9X8o1Gw&list=WL&index=5)
