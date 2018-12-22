@@ -24,6 +24,7 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - https://fsastore.com/Travel-Essentials-C276.aspx
 - Use Promo Code: COVERED - first order
 - https://fsastore.com/Quell-Wearable-Pain-Relief-Bundle--P25674.aspx
+- https://shadyrays.com/collections/shady-rays-rx
 
 # Linux notes #
 - [File system Hierarchy](http://www.aboutlinux.info/2007/03/what-does-etc-stands-for-in-linuxunix.html)
@@ -39,6 +40,15 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 # Server notes #
 - [QOwnNotes](https://www.qownnotes.org/)
   - [On GitHub](https://github.com/QtWorks/QOwnNotes)
+- [Pi Home Server](https://www.instructables.com/id/Ultimate-Pi-Based-Home-Server/)
 
 # Honeymoon notes #
 - [Adventurers New Zealand honeymoon](https://www.luxuryadventures.co.nz/packages/package-85.html?utm_source=facebook&utm_medium=cpc&utm_campaign=Audience+-+Honeymoons&utm_content=Single+Image+-+Adventurers+Honeymoon+-+V2)
+
+# Electronic notes #
+- [enclosures] (http://www.mini-box.com/site/index.html)
+- [PicoBuck LED Driver](https://www.sparkfun.com/products/13705)
+- [Hologram cellular connectivity](https://hologram.io/)
+
+# Instant pot recipes #
+- https://www.huffpost.com/entry/best-instant-pot-recipes_n_5a5e6d79e4b096ecfca85dcf
