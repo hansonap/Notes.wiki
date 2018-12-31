@@ -31,7 +31,7 @@
    ```
    sudo apt-get update
    sudo apt-get upgrade
-   sudo apt-get install mosquitto
+   sudo apt-get install mosquitto mosquitto-clients
    ```
 1.  check status ```sudo service mosquitto status```
 1. setup ssl
@@ -56,11 +56,30 @@
    # Use the CA key to verify and sign the server certificate
    openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key -CAcreateserial -out server.crt -days 360
 
-   # copy necessary files to mosquito directory
+   # Copy necessary files to mosquito directory
    sudo cp ca.crt /etc/mosquitto/ca_certificates/
    sudo cp server.crt /etc/mosquitto/certs/
    sudo cp server.key /etc/mosquitto/certs/
 
+   # Create config file
+   sudo gunzip -k /usr/share/doc/mosquitto/examples/mosquitto.conf.gz
+   sudo cp /usr/share/doc/mosquitto/examples/mosquitto.conf /etc/mosquitto/conf.d/
+
+   # Edit config file
+   sudo nano /etc/mosquitto/conf.d/mosquitto.conf
+   # =================================================================
+   # Default listener
+   # =================================================================
+   port 8883
+   # =================================================================
+   # Certificate based SSL/TLS support
+   # =================================================================
+   cafile /etc/mosquitto/ca_certificates/ca.crt
+   keyfile /etc/mosquitto/certs/server.key
+   certfile /etc/mosquitto/certs/server.cert
+   tls_version tlsv1
+
+   # 
    ```
 
 > Note: pi password was used to protect key
