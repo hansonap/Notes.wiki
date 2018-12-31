@@ -39,8 +39,8 @@ On server:
    test $VERSION_ID = "9" && echo "deb https://repos.influxdata.com/debian stretch stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
    ```
 1. Install
-```
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install telegraf
-```
+   ```
+   sudo apt-get update
+   sudo apt-get upgrade
+   sudo apt-get install telegraf
+   ```
