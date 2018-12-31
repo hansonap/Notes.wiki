@@ -12,6 +12,7 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 1. [lake esp32 upload files instructions](https://github.com/hansonap/Notes/wiki/lake_esp32_upload_instructions)
 1. [DAH esp32 todo](https://github.com/hansonap/Notes/wiki/DAH_esp32_todo)
 1. [Enabling Google API](https://github.com/hansonap/Notes/wiki/Enabling-Google-API)
+1. [Raspberry pi server notes](https://github.com/hansonap/Notes/wiki/Raspberry-pi-server-notes)
 
 # FSA store purchases #
 - https://fsastore.com/Reliefband-20-Nausea-Relief-P26004.aspx?utm_source=bronto&utm_medium=email&utm_campaign=Customer+Email+-+BP09+-+20181209+-+Travel&contact_eid=4a6f3165-c5f0-4406-9754-d1ff018ce5fe&fsa_uid=1bc821fd63b492ee2685039067312de4&mi_ecmp=Customer+Email+-+BP09+-+20181209+-+Travel&mi_u=4a6f3165-c5f0-4406-9754-d1ff018ce5fe&_bta_tid=006114504121392333493922136073864817249058172157166459405386984126936563976424912543837940615951451140&_bta_c=jlyr6hgbfk0n7p5r0uweaz74a9x5x
