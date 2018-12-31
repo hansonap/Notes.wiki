@@ -46,3 +46,7 @@ On server:
    ```
 1. Start telegraf service ```sudo systemctl start telegraf```
 1. Edit configuration file...
+
+
+# other random notes #
+https://cheapsslsecurity.com/
