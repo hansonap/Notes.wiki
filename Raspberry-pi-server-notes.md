@@ -23,3 +23,19 @@
 1. Test config file `sudo sshd -t`
 1. Reload configuration file `sudo systemctl reload ssh`
 1. Other items not yet implemented such as Fail2Ban, milti-factor authentication, custom banner, message of the day, SSH audit, and regenerate moduli, can be found [here](https://medium.com/@jasonrigden/hardening-ssh-1bcb99cd4cef)
+
+# Install TICK #
+## Install telegraf ##
+On server:
+1. Add apt-get stuff
+```
+curl -sL https://repos.influxdata.com/influxdb.key | sudo apt-key add -
+  source /etc/lsb-release
+  echo "deb https://repos.influxdata.com/${DISTRIB_ID,,} ${DISTRIB_CODENAME} stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+```
+1. Install
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install telegraf
+```
