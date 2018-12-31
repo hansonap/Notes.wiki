@@ -8,7 +8,10 @@
      ClientAliveInterval 300
      ClientAliveCountMax 2
      ```
-   - test
+   - Whitelist Users with the line `AllowUsers pi`
+   - Un-comment the following line `AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
 1. Test config file `sshd -t`
 1. Reload configuration file `sudo systemctl reload sshd`
    - `sudo service sshd reload`?
+1. follow [this](https://devops.profitbricks.com/tutorials/use-ssh-keys-with-putty-on-windows/) link to create private / public key, transfer to server, and test connecting with keys
+1.
