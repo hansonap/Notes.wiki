@@ -24,6 +24,48 @@
 1. Reload configuration file `sudo systemctl reload ssh`
 1. Other items not yet implemented such as Fail2Ban, milti-factor authentication, custom banner, message of the day, SSH audit, and regenerate moduli, can be found [here](https://medium.com/@jasonrigden/hardening-ssh-1bcb99cd4cef)
 
+> Note: pi password was used to protect key
+
+# Mosquitto #
+1. Install
+   ```
+   sudo apt-get update
+   sudo apt-get upgrade
+   sudo apt-get install mosquitto
+   ```
+1.  check status ```sudo service mosquitto status```
+1. setup ssl
+   ```
+   # create dir to store certs
+   mkdir mqtt_certs
+   cd mqtt_certs/
+
+   # create a key pair for the CA
+   openssl genrsa -des3 -out ca.key 2048
+
+   # Create a certificate for the CA using the CA key
+   openssl req -new -x509 -days 1826 -key ca.key -out ca.crt
+
+   # Create a server key pair to be used by the broker
+   openssl genrsa -out server.key 2048
+
+   # Create a certificate request .csr.
+   # we don't send this request as we are the CA
+   openssl req -new -out server.csr -key server.key
+
+   # Use the CA key to verify and sign the server certificate
+   openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key -CAcreateserial -out server.crt -days 360
+
+   # copy necessary files to mosquito directory
+   sudo cp ca.crt /etc/mosquitto/ca_certificates/
+   sudo cp server.crt /etc/mosquitto/certs/
+   sudo cp server.key /etc/mosquitto/certs/
+
+   ```
+
+> Note: pi password was used to protect key
+
+
 # Install TICK #
 ## Install telegraf ##
 On server:
