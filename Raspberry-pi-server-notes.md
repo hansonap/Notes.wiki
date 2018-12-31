@@ -44,3 +44,5 @@ On server:
    sudo apt-get upgrade
    sudo apt-get install telegraf
    ```
+1. Start telegraf service ```sudo systemctl start telegraf```
+1. Edit configuration file...
