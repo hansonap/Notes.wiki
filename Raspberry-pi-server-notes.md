@@ -87,7 +87,6 @@
 
 
 # Install TICK #
-## Install telegraf ##
 On server:
 1. Add apt-get stuff
    ```
@@ -105,9 +104,22 @@ On server:
    sudo apt-get update
    sudo apt-get upgrade
    sudo apt-get install telegraf
+   sudo apt-get install influxdb
+   sudo apt-get install chronograf
+   sudo apt-get install kapacitor
    ```
+1. Start influxd with ```sudo service influxd start```
+1. Use browser to go to ip_address:8888
+   - Set retention policy to 7d and continue
+   - Add influxdb and system dashboards and continue
+   - 
+
+
 1. Start telegraf service ```sudo systemctl start telegraf```
-1. Edit configuration file...
+1. Edit configuration file
+   ```
+   sudo nano /etc/telegraf/telegraf.conf
+   ```
 
 
 # other random notes #
