@@ -35,6 +35,7 @@
    ```
 1.  check status ```sudo service mosquitto status```
 1. setup ssl
+   > Couldn't get this working, so it has been skipped.
    ```
    # create dir to store certs
    mkdir mqtt_certs
