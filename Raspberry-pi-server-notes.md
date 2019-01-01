@@ -110,9 +110,12 @@ On server:
    ```
 1. Start influxd with ```sudo service influxd start```
 1. Use browser to go to ip_address:8888
-   - Set retention policy to 7d and continue
    - Add influxdb and system dashboards and continue
+   - modify /etc/telegraf/telegraf.conf to make sure influxd and system dashboards are completely operational
+1. Modify retention policies to 7 days w/ shard of one day
+1. Modify /etc/telegraf/telegraf.conf
    - 
+
 
 
 1. Start telegraf service ```sudo systemctl start telegraf```
