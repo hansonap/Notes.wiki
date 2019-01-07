@@ -3,8 +3,9 @@
    - [download link](https://www.raspberrypi.org/downloads/raspbian/).
    - [flashing instructions](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
 1. Enable ssh by adding a file named 'ssh' (no extension) to the root directory of the boot partition of the uSD card.
-1. Insert uSD card into Pi, and power on with Ethernet plugged in
+1. Insert uSD card into Pi, and power on with Ethernet plugged in.
    > If using the wifi adapter instead of etherent, figure out how to modify boot files on uSD card and update this documentation.
+
 1. Connect to server using ssh
    - 
 1. Install and setup ddclient
