@@ -5,11 +5,28 @@
 1. Enable ssh by adding a file named 'ssh' (no extension) to the root directory of the boot partition of the uSD card.
 1. Insert uSD card into Pi, and power on with Ethernet plugged in.
    > If using the wifi adapter instead of etherent, figure out how to modify boot files on uSD card and update this documentation.
-
-1. Connect to server using ssh
-   - 
-1. Install and setup ddclient
-
+1. Connect to server using ssh.
+   - username: pi
+   - password: raspberry
+1. Change password to strong password using `passwd` and following prompt.
+1. Install and setup ddclient 
+   - sudo apt-get install ddclient
+   - follow or skip prompt
+   - let install finish (may take a few minutes)
+   - edit ddclient config file
+     ```
+     sudo nano /etc/ddclient.conf
+     #
+     ssl = yes
+     protocol=googledomains
+     use=web, web=ipinfo.io/ip
+     login=XXXXXXXXX
+     password='XXXXXXXXXX'
+     sub.domain.com
+     ```
+   - sudo service ddclient restart
+   - sudo service ddclient status
+   - check google domains for update status
 1. Modify server's /ect/ssh/sshd_config
    - Make backup first
    - Need to edit using sudo.
