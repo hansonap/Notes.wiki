@@ -7,6 +7,7 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 
 # ESP32 notes #
 1. [General](https://github.com/hansonap/Notes/wiki/ESP32-notes)
+1. [Road map](https://github.com/hansonap/Notes/wiki/Road-map)
 
 # DAH_lake notes #
 1. [lake esp32 upload files instructions](https://github.com/hansonap/Notes/wiki/lake_esp32_upload_instructions)
