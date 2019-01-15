@@ -1,0 +1,7 @@
+- send time stamp with message
+- send to multiple mqtt brokers
+- put all sensors instance defs into json
+- remove alert
+- remove bulk of topic
+- allow entering of wifi credentials at a particular point
+- password protect stuff
