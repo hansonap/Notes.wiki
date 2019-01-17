@@ -135,7 +135,26 @@ On server:
    sudo apt-get install chronograf
    sudo apt-get install kapacitor
    ```
-1. Start influxd with ```sudo service influxd start```
+1. check and start (if necessary) services
+   ```
+   sudo service telegraf start
+   sudo service telegraf status
+   sudo service influxd start
+   sudo service influxd status
+   sudo service chronograf start
+   sudo service chronograf status
+   sudo service kapacitor start
+   sudo service kapacitor status
+   ```
+1. modify retention policy on telegraf db, and create DAH db
+   ```
+   influx
+   alter retention policy autogen on telegraf duration 7d shard duration 1d
+   create database DAH with duration 7d
+   exit
+   ```
+1. Copy over telegraf.conf to /etc/telegraf/telegraf.conf
+   > write instructions, and say what has been modified
 1. Use browser to go to ip_address:8888
    - Add influxdb and system dashboards and continue
    - modify /etc/telegraf/telegraf.conf to make sure influxd and system dashboards are completely operational
