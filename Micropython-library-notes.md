@@ -6,6 +6,7 @@ The general installation instructions[[1]](https://github.com/micropython/microp
 >>>upip.install('micropython-umqtt.robust')
 >>>from umqtt.simple import MQTTClient  # verify install
 ```
+> Use mobaxterm or similar.
 
 Sometimes the `umqtt.simple` module is empty! To fix this, download it and copy to the device as follows[[2]](https://github.com/micropython/micropython-lib/issues/250):
 1. https://github.com/micropython/micropython-lib/blob/master/umqtt.simple/umqtt/simple.py
