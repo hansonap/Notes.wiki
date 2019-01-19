@@ -9,7 +9,7 @@ These instructions apply to Windows
 
 # Erase flash / write flash #
 > On Windows, do not run `esptool.py` but `esptool` otherwise you may get the error "failed to create process."
-1. `esptool --port COM<X> erase_flash` (current directory doesn't yet matter)
+1. `esptool --chip esp32 --port COM7 write_flash -z 0x1000 esp32-20190113-v1.9.4-779-g5064df207.bin` (current directory doesn't yet matter)
    - COM7 or COM11 for DAH
    - To resolve error: `A fatal error occurred: Failed to connect to Espressif device: Invalid head of p
 acket (0x08)`:
