@@ -16,19 +16,6 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 1. [Raspberry pi server notes](https://github.com/hansonap/Notes/wiki/Raspberry-pi-server-notes)
 1. [temp](https://github.com/hansonap/Notes/wiki/temp)
 
-# FSA store purchases #
-- https://fsastore.com/Reliefband-20-Nausea-Relief-P26004.aspx?utm_source=bronto&utm_medium=email&utm_campaign=Customer+Email+-+BP09+-+20181209+-+Travel&contact_eid=4a6f3165-c5f0-4406-9754-d1ff018ce5fe&fsa_uid=1bc821fd63b492ee2685039067312de4&mi_ecmp=Customer+Email+-+BP09+-+20181209+-+Travel&mi_u=4a6f3165-c5f0-4406-9754-d1ff018ce5fe&_bta_tid=006114504121392333493922136073864817249058172157166459405386984126936563976424912543837940615951451140&_bta_c=jlyr6hgbfk0n7p5r0uweaz74a9x5x
-- https://fsastore.com/Back-A-Line-Back-Support-with-Lumbar-Pad-Large-Black-P24712.aspx
-- https://fsastore.com/Omron-electroTHERAPY-Max-Power-Relief-Device-P24397.aspx
-- https://fsastore.com/Essential-Medical-Supply-Digital-Tens-Unit-S2000-P24105.aspx
-- https://fsastore.com/Withings-Wireless-Arm-Blood-Pressure-Monitor-P24906.aspx
-- https://fsastore.com/Raybaby-Non-Contact-Sleep-and-Breathing-Baby-Monitor-with-Video-P26599.aspx
-- https://fsastore.com/Owlet-Smart-Sock-2-Baby-Monitor-P25664.aspx
-- https://fsastore.com/Travel-Essentials-C276.aspx
-- Use Promo Code: COVERED - first order
-- https://fsastore.com/Quell-Wearable-Pain-Relief-Bundle--P25674.aspx
-- https://shadyrays.com/collections/shady-rays-rx
-
 # Linux notes #
 - [File system Hierarchy](http://www.aboutlinux.info/2007/03/what-does-etc-stands-for-in-linuxunix.html)
 
