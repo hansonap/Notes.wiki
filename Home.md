@@ -48,3 +48,8 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [Algorithms](https://github.com/TheAlgorithms/Python)
 - [Structuring of projects](https://docs.python-guide.org/writing/structure/)
   - [another resource](https://github.com/pypa/sampleproject)
+
+# Wedding website resources #
+- [django-wedding-website](https://github.com/czue/django-wedding-website)
+- [django-wedsite](https://pypi.org/project/django-wedsite/)
+- [Automating Wedding RSVPS with Python and Google Docs](http://nickhand.github.io/blog/pages/2018/01/10/automating-wedding-rsvps/)
