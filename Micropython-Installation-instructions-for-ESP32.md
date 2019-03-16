@@ -4,12 +4,12 @@ These instructions apply to Windows
 1. Open anaconda prompt
  - ![Anaconda Prompt](https://github.com/hansonap/Notes/blob/master/docs/anaconda_prompt.png?raw=true)
 1. create env
-'''
+```
 conda create -n esp32_py36 python=3.6
 activate esp32_py36
 pip install esptool
 pip install mpfshell
-'''
+```
 
 # Erase flash / write flash #
 > On Windows, do not run `esptool.py` but `esptool` otherwise you may get the error "failed to create process."
