@@ -5,7 +5,7 @@
 1. find correct python environment using "conda env list"
    - should be "esp32_py36"
 1. swap to env using "activate esp32_py36"
-1. cd to Dropbox/iot/tools
+1. cd to directory of file
 1. open mpfshell with 'mpfshell'
 1. if esp has our software installed, kick device into programmable state:
    - click reset button
