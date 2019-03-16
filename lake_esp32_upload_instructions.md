@@ -8,13 +8,13 @@
 1. cd to Dropbox/iot/tools
 1. open mpfshell with 'mpfshell'
 1. if esp has our software installed, kick device into programmable state:
-  - click reset button
-  - what for LED to start flashing
-  - immediately hold down button zero until LED is solid
+   - click reset button
+   - what for LED to start flashing
+   - immediately hold down button zero until LED is solid
 1. connect to esp with 'open COM<X>'
 1. transfer file with 'put <filename.py>'
 1. close COM port with 'close'
-  - might be `close COM<X>`
+   - might be `close COM<X>`
 1. open MobaXterm
 1. Connect using COM<X>
 1. press "Ctrl+D" to soft reset, putting new code into effect.
