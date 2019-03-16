@@ -8,9 +8,10 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 # ESP32 notes #
 1. [General](https://github.com/hansonap/Notes/wiki/ESP32-notes)
 1. [Road map](https://github.com/hansonap/Notes/wiki/Road-map)
+1. [lake esp32 upload files instructions](https://github.com/hansonap/Notes/wiki/esp32-generic-upload-instructions)
 
-# DAH_lake notes #
-1. [lake esp32 upload files instructions](https://github.com/hansonap/Notes/wiki/lake_esp32_upload_instructions)
+# DAH esp notes #
+1. [DAH upload instructions](https://github.com/hansonap/Notes/wiki/DAH-esp32-upload)
 1. [DAH esp32 todo](https://github.com/hansonap/Notes/wiki/DAH_esp32_todo)
 1. [Enabling Google API](https://github.com/hansonap/Notes/wiki/Enabling-Google-API)
 1. [Raspberry pi server notes](https://github.com/hansonap/Notes/wiki/Raspberry-pi-server-notes)
