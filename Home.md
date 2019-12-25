@@ -1,7 +1,6 @@
 Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/).
 
 # Micropython #
-1. [Documentation notes](https://github.com/hansonap/Notes/wiki/micropython) - APH / micropython collaboration notes.
 1. [Installation instructions for esp32](https://github.com/hansonap/Notes/wiki/Micropython-Installation-instructions-for-ESP32)
 1. [Lib notes](https://github.com/hansonap/Notes/wiki/Micropython-library-notes)
 
