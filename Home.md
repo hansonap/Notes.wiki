@@ -39,6 +39,13 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [enclosures] (http://www.mini-box.com/site/index.html)
 - [PicoBuck LED Driver](https://www.sparkfun.com/products/13705)
 - [Hologram cellular connectivity](https://hologram.io/)
+## Sensors ##
+### Utility sniffer ###
+- [HARVESTING AND GRAPHING WIRELESS HOUSEHOLD UTILITY METER INFO](https://hackaday.com/2012/04/09/harvesting-and-graphing-wireless-household-utility-meter-info/)
+- [AMRUSB-1 Utility Meter Data Receiver](http://www.gridinsight.com/products/amrusb-1/)
+- [OV-1 AMR Receiver Module](http://www.gridinsight.com/products/grid-insight-ov-1-embeddable-amr-receiver-module/)
+- [RF SNIFFING ON-THE-GO](https://hackaday.com/2011/10/08/rf-sniffing-on-the-go/)
+- [A Bluetooth GoodFET for the N900](http://travisgoodspeed.blogspot.com/2011/09/bluetooth-goodfet-for-n900.html)
 
 # Instant pot recipes #
 - https://www.huffpost.com/entry/best-instant-pot-recipes_n_5a5e6d79e4b096ecfca85dcf
