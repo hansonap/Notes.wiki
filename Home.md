@@ -55,6 +55,13 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [Algorithms](https://github.com/TheAlgorithms/Python)
 - [Structuring of projects](https://docs.python-guide.org/writing/structure/)
   - [another resource](https://github.com/pypa/sampleproject)
+- Debugging
+  - [Debugging with Gbd](https://wiki.python.org/moin/DebuggingWithGdb)
+  - [pdb — The Python Debugger](https://docs.python.org/3/library/pdb.html)
+
+# Programming general #
+- [Process stuff (read vars, get parents, etc.)](https://github.com/gapotchenko/Gapotchenko.FX/tree/master/Source/Gapotchenko.FX.Diagnostics.Process)
+  - For .NET but could use with python via pythonnet
 
 # Wedding website resources #
 - [django-wedding-website](https://github.com/czue/django-wedding-website)
