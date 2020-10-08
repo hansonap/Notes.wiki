@@ -59,7 +59,7 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
   - [Debugging with Gbd](https://wiki.python.org/moin/DebuggingWithGdb)
   - [pdb — The Python Debugger](https://docs.python.org/3/library/pdb.html)
 - Pipes
-  - [Subprocess.Popen]: cloning stdout and stderr both to terminal and variables](https://code-examples.net/en/q/1064d4d). Executive Summary (or "tl;dr" version): it's easy when there's at most one subprocess.PIPE, otherwise it's hard.
+  - [Subprocess.Popen: cloning stdout and stderr both to terminal and variables](https://code-examples.net/en/q/1064d4d). Executive Summary (or "tl;dr" version): it's easy when there's at most one subprocess.PIPE, otherwise it's hard.
 
 # Programming general #
 - [Process stuff (read vars, get parents, etc.)](https://github.com/gapotchenko/Gapotchenko.FX/tree/master/Source/Gapotchenko.FX.Diagnostics.Process)
