@@ -69,3 +69,6 @@ Welcome to the Notes wiki! [Edit cheat sheet](https://help.github.com/articles/b
 - [django-wedding-website](https://github.com/czue/django-wedding-website)
 - [django-wedsite](https://pypi.org/project/django-wedsite/)
 - [Automating Wedding RSVPS with Python and Google Docs](http://nickhand.github.io/blog/pages/2018/01/10/automating-wedding-rsvps/)
+
+# Shop #
+- [Low rider cnc router](https://www.v1engineering.com/lowrider-cnc/)
