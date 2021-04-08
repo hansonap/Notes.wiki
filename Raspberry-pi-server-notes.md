@@ -8,7 +8,7 @@
 1. Connect to server using ssh.
    - username: pi
    - password: raspberry
-1. Change password to strong password using `passwd` and following prompt.
+1. Change password to strong password using `passwd` and following prompt. Store in keypass.
 1. Install and setup ddclient 
    - sudo apt-get install ddclient
    - follow or skip prompt
