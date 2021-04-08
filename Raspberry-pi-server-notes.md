@@ -30,11 +30,11 @@
 1. Modify server's /ect/ssh/sshd_config
    - Make backup first
    - Need to edit using sudo.
-   - Disable log in of root. Make sure the line `PermitRootLogin yes` does not appear, and that the following line does `PermitRootLogin prohibit-password`
+   - Disable login of root. Make sure the line `PermitRootLogin yes` does not appear, and that the following line does `PermitRootLogin prohibit-password`
    - Disconnect Idle Sessions with lines:
      ```
      ClientAliveInterval 300
-     ClientAliveCountMax 2
+     ClientAliveCountMax 4
      ```
    - Whitelist Users with the line `AllowUsers pi`
    - Un-comment the following line `AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
